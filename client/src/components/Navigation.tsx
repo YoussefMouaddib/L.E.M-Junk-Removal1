@@ -1,13 +1,14 @@
 import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Phone, Droplets } from "lucide-react";
+import { Menu, X, Phone, Trash2 } from "lucide-react";
+import { BUSINESS_INFO } from "@/lib/config";
 
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
-  { href: "/contact", label: "Contact" },
+  { href: "/contact", label: "Schedule" },
 ];
 
 export function Navigation() {
@@ -19,12 +20,12 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12">
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link href="/" className="flex items-center gap-2" data-testid="link-logo">
-            <div className="w-10 h-10 rounded-lg bg-primary flex items-center justify-center">
-              <Droplets className="w-6 h-6 text-primary-foreground" />
+            <div className="w-10 h-10 rounded-lg bg-green-600 flex items-center justify-center">
+              <Trash2 className="w-6 h-6 text-white" />
             </div>
             <div className="flex flex-col">
-              <span className="font-bold text-lg leading-tight">ClearFlow</span>
-              <span className="text-xs text-muted-foreground leading-tight">Plumbing Co.</span>
+              <span className="font-bold text-lg leading-tight">L.E.M</span>
+              <span className="text-xs text-muted-foreground leading-tight">Junk Removal</span>
             </div>
           </Link>
 
@@ -35,7 +36,7 @@ export function Navigation() {
                 href={link.href}
                 className={`text-sm font-medium transition-colors ${
                   location === link.href
-                    ? "text-primary"
+                    ? "text-green-600"
                     : "text-muted-foreground hover:text-foreground"
                 }`}
                 data-testid={`link-nav-${link.label.toLowerCase()}`}
@@ -47,15 +48,15 @@ export function Navigation() {
 
           <div className="hidden md:flex items-center gap-4">
             <a
-              href="tel:+15551234567"
+              href={`tel:${BUSINESS_INFO.phoneNumeric}`}
               className="flex items-center gap-2 text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
               data-testid="link-phone"
             >
               <Phone className="w-4 h-4" />
-              (555) 123-4567
+              {BUSINESS_INFO.phone}
             </a>
             <Link href="/contact">
-              <Button data-testid="button-get-quote-nav">Get Free Quote</Button>
+              <Button className="bg-green-600 hover:bg-green-700" data-testid="button-schedule-nav">Schedule Online</Button>
             </Link>
           </div>
 
@@ -78,7 +79,7 @@ export function Navigation() {
                   href={link.href}
                   className={`text-base font-medium transition-colors ${
                     location === link.href
-                      ? "text-primary"
+                      ? "text-green-600"
                       : "text-muted-foreground"
                   }`}
                   onClick={() => setIsOpen(false)}
@@ -88,16 +89,16 @@ export function Navigation() {
                 </Link>
               ))}
               <a
-                href="tel:+15551234567"
+                href={`tel:${BUSINESS_INFO.phoneNumeric}`}
                 className="flex items-center gap-2 text-base font-medium text-muted-foreground"
                 data-testid="link-mobile-phone"
               >
                 <Phone className="w-4 h-4" />
-                (555) 123-4567
+                {BUSINESS_INFO.phone}
               </a>
               <Link href="/contact" onClick={() => setIsOpen(false)}>
-                <Button className="w-full" data-testid="button-mobile-get-quote">
-                  Get Free Quote
+                <Button className="w-full bg-green-600 hover:bg-green-700" data-testid="button-mobile-get-quote">
+                  Schedule Online
                 </Button>
               </Link>
             </nav>

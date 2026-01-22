@@ -23,7 +23,8 @@ export const leads = pgTable("leads", {
   phone: text("phone").notNull(),
   email: text("email").notNull(),
   address: text("address").notNull(),
-  serviceType: text("service_type").notNull(),
+  junkType: text("junk_type").notNull(),
+  bestTime: text("best_time").notNull(),
   message: text("message"),
   createdAt: timestamp("created_at").defaultNow(),
 });
@@ -36,22 +37,23 @@ export const insertLeadSchema = createInsertSchema(leads).omit({
   phone: z.string().min(10, "Please enter a valid phone number"),
   email: z.string().email("Please enter a valid email address"),
   address: z.string().min(5, "Please enter your address"),
-  serviceType: z.string().min(1, "Please select a service type"),
+  junkType: z.string().min(1, "Please select a junk type"),
+  bestTime: z.string().min(1, "Please select a contact time"),
   message: z.string().optional(),
 });
 
 export type InsertLead = z.infer<typeof insertLeadSchema>;
 export type Lead = typeof leads.$inferSelect;
 
-export const serviceTypes = [
-  "Leak Repair",
-  "Drain Cleaning",
-  "Water Heater Services",
-  "Emergency Plumbing",
-  "Pipe Installation",
-  "Bathroom Remodeling",
-  "Sewer Line Services",
+export const junkTypes = [
+  "Furniture & Appliances",
+  "Garage Cleanout",
+  "Construction Debris",
+  "Yard Waste",
+  "Estate/Eviction",
+  "Commercial Junk",
   "Other",
 ] as const;
+
 
 export type ServiceType = typeof serviceTypes[number];

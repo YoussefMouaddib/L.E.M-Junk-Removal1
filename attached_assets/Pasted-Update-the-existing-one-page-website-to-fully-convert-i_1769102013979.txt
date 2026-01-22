@@ -1,0 +1,153 @@
+Update the existing one-page website to fully convert it from a plumbing business into a junk removal business, keeping the overall structure, layout, and UX patterns intact. Modify and adapt existing files—do not rebuild from scratch.
+
+Business info (use these exactly)
+
+Business name: L.E.M Junk Removal
+
+Email: l.e.mjunkremoval@gmail.com
+
+Phone (call/text): (832) 935-1405
+
+Centralize these values in a constants/config file so they are easy to change later.
+
+Hero section (important change)
+
+Keep the same UI layout and typography style
+
+Change the background to a full-width image slideshow
+
+One image visible at a time
+
+Images automatically change every 10 seconds
+
+Smooth fade or cross-fade transition
+
+Use placeholder images for now, clearly commented so real images can be dropped in later
+
+Ensure text remains readable (dark overlay or gradient on images)
+
+CTA changes:
+
+Remove “Free Quote”
+
+Primary CTA: “Schedule Online”
+
+Secondary CTA: “Call or Text (832) 935-1405”
+
+Second section (very important)
+
+Replace the current second section with a Before / After gallery:
+
+Two-column layout on desktop, stacked on mobile
+
+Each job shows:
+
+“Before” image
+
+“After” image
+
+Use placeholder images wired for easy replacement
+
+Add caption text like: “Real Jobs. Real Results.”
+
+Services section
+
+Replace plumbing services with:
+
+Furniture & appliance removal
+
+Garage & storage cleanouts
+
+Construction debris removal
+
+Yard waste removal
+
+Estate & eviction cleanouts
+
+Same-day / emergency junk removal
+
+Each service should have a short, conversion-focused description.
+
+About section
+
+Focus on speed, professionalism, respect for property, and responsible disposal/donation
+
+Emphasize local service, reliability, and straightforward scheduling
+
+Testimonials
+
+Keep structure
+
+Update copy to junk removal context
+
+Scheduling / Contact section (key logic change)
+
+Rename to “Schedule a Pickup”
+
+Form fields:
+
+Full name
+
+Phone number
+
+Email
+
+Address
+
+Type of junk (dropdown)
+
+Best time to be contacted (dropdown or text field)
+
+Message / item description
+
+Submission behavior:
+
+Log submissions to Notion database (placeholder integration)
+
+Treat submissions as schedule requests, not confirmed bookings
+
+Clear confirmation message explaining the owner will call/text to confirm
+
+Chatbot
+
+Update mock responses for junk removal:
+
+What items are accepted
+
+Same-day availability
+
+How scheduling works
+
+Pricing explanation (estimate after call/text)
+
+Guide users toward Schedule Online or Call/Text
+
+Design direction
+
+Clean, modern, high-trust
+
+White background, dark text
+
+Neutral or green accents (eco-friendly feel)
+
+Mobile-first, fully responsive
+
+Code requirements
+
+Maintain static-export compatibility
+
+Keep frontend and backend clearly separated
+
+Well-commented code
+
+Clearly mark:
+
+Slideshow images
+
+Before/after images
+
+Business info constants
+
+Backend structured for easy Notion + n8n webhook connection using placeholder URLs
+
+Proceed by modifying existing components and logic, not recreating the project.
