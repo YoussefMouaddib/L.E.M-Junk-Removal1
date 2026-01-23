@@ -1,3 +1,7 @@
+import junk1 from "@assets/junkremoval1_1769202125837.jpg";
+import junk2 from "@assets/junkremoval2_1769202110958.jpg";
+import junk3 from "@assets/collister-junk-removal_1769201890070.jpeg";
+
 export const BUSINESS_INFO = {
   name: "L.E.M Junk Removal",
   email: "l.e.mjunkremoval@gmail.com",
@@ -8,9 +12,9 @@ export const BUSINESS_INFO = {
 };
 
 export const SLIDESHOW_IMAGES = [
-  "https://images.unsplash.com/photo-1591033594798-33227a05780d?auto=format&fit=crop&q=80&w=1200", // Junk truck/bin
-  "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?auto=format&fit=crop&q=80&w=1200", // Cluttered garage
-  "https://images.unsplash.com/photo-1613214149257-84a1236814b7?auto=format&fit=crop&q=80&w=1200", // Cleanup work
+  junk1,
+  junk2,
+  junk3
 ];
 
 export const BEFORE_AFTER_JOBS = [
