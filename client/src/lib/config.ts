@@ -1,6 +1,10 @@
 import junk1 from "@assets/junkremoval1_1769202125837.jpg";
 import junk2 from "@assets/junkremoval2_1769202110958.jpg";
 import junk3 from "@assets/collister-junk-removal_1769201890070.jpeg";
+import before1 from "@assets/before1_1769204657260.jpg";
+import after1 from "@assets/after1_1769204657259.jpg";
+import before2 from "@assets/before2_1769204657260.jpg";
+import after2 from "@assets/after2_1769204657258.jpg";
 
 export const BUSINESS_INFO = {
   name: "L.E.M Junk Removal",
@@ -19,13 +23,13 @@ export const SLIDESHOW_IMAGES = [
 
 export const BEFORE_AFTER_JOBS = [
   {
-    before: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=600",
-    after: "https://images.unsplash.com/photo-1581578731548-c64695cc6954?auto=format&fit=crop&q=80&w=600",
-    caption: "Garage Cleanout",
+    before: before1,
+    after: after1,
+    caption: "Garage Cleanout - Job 1",
   },
   {
-    before: "https://images.unsplash.com/photo-1590374585152-ca0e8194c0d6?auto=format&fit=crop&q=80&w=600",
-    after: "https://images.unsplash.com/photo-1517581177682-a085bb7ffb15?auto=format&fit=crop&q=80&w=600",
-    caption: "Construction Debris",
+    before: before2,
+    after: after2,
+    caption: "Cardboard Removal - Job 2",
   },
 ];
