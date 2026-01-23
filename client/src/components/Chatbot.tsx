@@ -100,6 +100,20 @@ export function Chatbot() {
                 <div className={`max-w-[75%] px-3 py-2 rounded-lg text-sm ${m.isBot ? "bg-muted" : "bg-green-600 text-white"}`}>{m.text}</div>
               </div>
             ))}
+            {isTyping && (
+              <div className="flex items-end gap-2">
+                <div className="w-7 h-7 rounded-full bg-green-600 text-white flex items-center justify-center shrink-0">
+                  <Bot className="w-4 h-4" />
+                </div>
+                <div className="bg-muted px-3 py-2 rounded-lg">
+                  <div className="flex gap-1">
+                    <span className="w-1.5 h-1.5 bg-muted-foreground/50 rounded-full animate-bounce" />
+                    <span className="w-1.5 h-1.5 bg-muted-foreground/50 rounded-full animate-bounce [animation-delay:0.2s]" />
+                    <span className="w-1.5 h-1.5 bg-muted-foreground/50 rounded-full animate-bounce [animation-delay:0.4s]" />
+                  </div>
+                </div>
+              </div>
+            )}
             <div ref={messagesEndRef} />
           </div>
           <div className="p-3 border-t bg-background">
@@ -111,6 +125,9 @@ export function Chatbot() {
             <div className="flex items-center gap-2">
               <Input value={inputValue} onChange={(e) => setInputValue(e.target.value)} onKeyDown={(e) => e.key === "Enter" && handleSendMessage(inputValue)} placeholder="Ask a question..." className="flex-1" />
               <Button size="icon" className="bg-green-600" onClick={() => handleSendMessage(inputValue)} disabled={!inputValue.trim()}><Send className="w-4 h-4" /></Button>
+            </div>
+            <div className="mt-2 text-[10px] text-center text-muted-foreground">
+              For immediate booking, call or text <a href={`tel:${BUSINESS_INFO.phoneNumeric}`} className="text-green-600 font-bold">{BUSINESS_INFO.phone}</a>
             </div>
           </div>
         </Card>

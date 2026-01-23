@@ -20,7 +20,7 @@ export default function Services() {
         <h1 className="text-4xl md:text-5xl font-bold mb-4">Our Junk Removal Services</h1>
         <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto mb-8">From single item pickups to full property cleanouts, we handle the heavy lifting so you don't have to.</p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Link href="/contact"><Button size="lg" className="bg-green-600 hover:bg-green-700 text-base px-8">Schedule Online <ArrowRight className="w-5 h-5 ml-2" /></Button></Link>
+          <Link href="/contact"><Button size="lg" className="bg-green-600 hover:bg-green-700 text-base px-8">Book a Pickup <ArrowRight className="w-5 h-5 ml-2" /></Button></Link>
           <a href={`tel:${BUSINESS_INFO.phoneNumeric}`}><Button size="lg" variant="outline" className="text-base px-8 border-green-600 text-green-600 hover:bg-green-50"><Phone className="w-5 h-5 mr-2" /> Call or Text</Button></a>
         </div>
       </section>
@@ -31,7 +31,7 @@ export default function Services() {
               <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4"><s.icon className="w-6 h-6 text-green-600" /></div>
               <h3 className="text-xl font-semibold mb-2">{s.title}</h3>
               <p className="text-muted-foreground mb-4 leading-relaxed">{s.description}</p>
-              <Link href="/contact"><span className="text-sm font-medium text-green-600 hover:underline inline-flex items-center gap-1">Request this service <ArrowRight className="w-4 h-4" /></span></Link>
+              <Link href="/contact"><span className="text-sm font-medium text-green-600 hover:underline inline-flex items-center gap-1">Contact for service <ArrowRight className="w-4 h-4" /></span></Link>
             </Card>
           ))}
         </div>
