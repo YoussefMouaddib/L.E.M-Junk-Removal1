@@ -189,40 +189,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-16 md:py-24">
-        <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4" data-testid="text-services-heading">
-              How We Can Help
-            </h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
-              Professional hauling for residential and commercial spaces. No job is too big or too small.
-            </p>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {services.map((service, index) => (
-              <Card
-                key={index}
-                className="p-6 hover:-translate-y-1 transition-transform duration-300 border-green-500/10"
-                data-testid={`card-service-${index}`}
-              >
-                <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
-                  <service.icon className="w-6 h-6 text-green-600" />
-                </div>
-                <h3 className="text-lg font-semibold mb-2">{service.title}</h3>
-                <p className="text-sm text-muted-foreground mb-4">{service.description}</p>
-                <Link href="/services">
-                  <span className="text-sm font-medium text-green-600 hover:underline inline-flex items-center gap-1">
-                    Learn more
-                    <ArrowRight className="w-4 h-4" />
-                  </span>
-                </Link>
-              </Card>
-            ))}
-          </div>
-        </div>
-      </section>
-
       <section className="py-16 md:py-24 bg-card">
         <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12">
           <div className="text-center mb-12">
@@ -257,6 +223,40 @@ export default function Home() {
                     <p className="text-xs text-muted-foreground">{testimonial.location}</p>
                   </div>
                 </div>
+              </Card>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 md:py-24">
+        <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4" data-testid="text-services-heading">
+              How We Can Help
+            </h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Professional hauling for residential and commercial spaces. No job is too big or too small.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {services.map((service, index) => (
+              <Card
+                key={index}
+                className="p-6 hover:-translate-y-1 transition-transform duration-300 border-green-500/10"
+                data-testid={`card-service-${index}`}
+              >
+                <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                  <service.icon className="w-6 h-6 text-green-600" />
+                </div>
+                <h3 className="text-lg font-semibold mb-2">{service.title}</h3>
+                <p className="text-sm text-muted-foreground mb-4">{service.description}</p>
+                <Link href="/services">
+                  <span className="text-sm font-medium text-green-600 hover:underline inline-flex items-center gap-1">
+                    Learn more
+                    <ArrowRight className="w-4 h-4" />
+                  </span>
+                </Link>
               </Card>
             ))}
           </div>

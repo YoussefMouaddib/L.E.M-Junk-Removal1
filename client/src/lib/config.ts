@@ -25,11 +25,11 @@ export const BEFORE_AFTER_JOBS = [
   {
     before: before1,
     after: after1,
-    caption: "Garage Cleanout - Job 1",
+    caption: "",
   },
   {
     before: before2,
     after: after2,
-    caption: "Cardboard Removal - Job 2",
+    caption: "",
   },
 ];
