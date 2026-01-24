@@ -22,7 +22,7 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12">
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link href="/" className="flex items-center gap-2" data-testid="link-logo">
-            <img src={logoPng} alt="L.E.M Junk Removal" className="h-20 md:h-24 w-auto object-contain" />
+            <img src={logoPng} alt="L.E.M Junk Removal" className="h-16 md:h-16 w-auto object-contain" />
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">
