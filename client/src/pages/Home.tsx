@@ -20,6 +20,7 @@ import {
   ThumbsUp,
 } from "lucide-react";
 import { SiGoogle } from "react-icons/si";
+import googlePng from "@assets/google_1769221388476.png";
 import { BUSINESS_INFO, SLIDESHOW_IMAGES, BEFORE_AFTER_JOBS } from "@/lib/config";
 
 const valueProps = [
@@ -267,8 +268,8 @@ export default function Home() {
                     <p className="text-xs text-muted-foreground">{testimonial.location}</p>
                   </div>
                 </div>
-                <div className="absolute bottom-4 right-4 text-blue-500">
-                  <SiGoogle className="w-5 h-5" />
+                <div className="absolute bottom-4 right-4">
+                  <img src={googlePng} alt="Google" className="w-5 h-5 object-contain" />
                 </div>
               </Card>
             ))}

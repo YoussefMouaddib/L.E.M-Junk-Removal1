@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Menu, X, Phone, Trash2 } from "lucide-react";
 import { BUSINESS_INFO } from "@/lib/config";
 
-import logoPng from "@assets/logo_1769204681073.PNG";
+import logoPng from "@assets/logo1_1769221397285.PNG";
 
 const navLinks = [
   { href: "/", label: "Home" },
@@ -22,7 +22,7 @@ export function Navigation() {
       <div className="max-w-7xl mx-auto px-6 md:px-8 lg:px-12">
         <div className="flex items-center justify-between h-16 md:h-20">
           <Link href="/" className="flex items-center gap-2" data-testid="link-logo">
-            <img src={logoPng} alt="L.E.M Junk Removal" className="h-16 md:h-16 w-auto object-contain" />
+            <img src={logoPng} alt="L.E.M Junk Removal" className="h-14 md:h-16 w-auto object-contain" />
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">
