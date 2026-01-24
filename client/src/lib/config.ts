@@ -12,7 +12,7 @@ export const BUSINESS_INFO = {
   phone: "(832) 935-1405",
   phoneNumeric: "8329351405",
   slogan: "Real Jobs. Real Results.",
-  location: "Serving Houston & Surrounding Areas",
+  location: "Serving Austin,TX & Surrounding Areas",
 };
 
 export const SLIDESHOW_IMAGES = [

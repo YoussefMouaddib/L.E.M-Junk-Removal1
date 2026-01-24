@@ -1,21 +1,22 @@
 import { Link } from "wouter";
-import { Trash2, Phone, Mail, MapPin, Clock, Shield, Award, Zap } from "lucide-react";
+import { Shield, Award, Zap, Phone, Mail, MapPin, Clock } from "lucide-react";
+import logoPng from "@assets/logo1_1769221397285.PNG";
 import { BUSINESS_INFO } from "@/lib/config";
 
 const quickLinks = [
   { href: "/", label: "Home" },
   { href: "/services", label: "Services" },
   { href: "/about", label: "About Us" },
-  { href: "/contact", label: "Schedule" },
+  { href: "/contact", label: "Book Pickup" },
 ];
 
 const services = [
-  "Furniture & Appliances",
-  "Garage Cleanouts",
-  "Construction Debris",
-  "Yard Waste",
-  "Estate/Eviction",
-  "Same-day Removal",
+  { href: "/services", label: "Furniture & Appliances" },
+  { href: "/services", label: "Garage Cleanouts" },
+  { href: "/services", label: "Construction Debris" },
+  { href: "/services", label: "Yard Waste" },
+  { href: "/services", label: "Estate/Eviction" },
+  { href: "/services", label: "Same-day Removal" },
 ];
 
 export function Footer() {
@@ -25,17 +26,11 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <div className="w-10 h-10 rounded-lg bg-green-600 flex items-center justify-center">
-                <Trash2 className="w-6 h-6 text-white" />
-              </div>
-              <div className="flex flex-col">
-                <span className="font-bold text-lg leading-tight">L.E.M</span>
-                <span className="text-xs text-muted-foreground leading-tight">Junk Removal</span>
-              </div>
+              <img src={logoPng} alt="L.E.M Junk Removal" className="h-12 w-auto object-contain" />
             </Link>
             <p className="text-sm text-muted-foreground leading-relaxed">
               Professional junk removal for residential and commercial properties. 
-              Local, reliable, and eco-friendly disposal.
+              Locally owned and operated in the Austin area.
             </p>
             <div className="flex items-center gap-4 pt-2">
               <div className="flex items-center gap-1.5 text-xs text-muted-foreground">
@@ -66,7 +61,11 @@ export function Footer() {
             <h3 className="font-semibold text-base mb-4">Our Services</h3>
             <ul className="space-y-3">
               {services.map((service) => (
-                <li key={service} className="text-sm text-muted-foreground">{service}</li>
+                <li key={service.label}>
+                  <Link href={service.href} className="text-sm text-muted-foreground hover:text-foreground transition-colors">
+                    {service.label}
+                  </Link>
+                </li>
               ))}
             </ul>
           </div>

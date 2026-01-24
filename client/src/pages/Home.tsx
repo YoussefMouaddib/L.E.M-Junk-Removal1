@@ -32,7 +32,7 @@ const valueProps = [
   {
     icon: Shield,
     title: "Professional Team",
-    description: "Fully insured and respectful of your property. We handle everything.",
+    description: "Respectful of your property. We handle everything.",
   },
   {
     icon: DollarSign,
@@ -114,7 +114,7 @@ export default function Home() {
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 px-4 py-2 bg-green-600/20 backdrop-blur-sm border border-green-500/30 rounded-full mb-6 text-green-400">
               <CheckCircle className="w-4 h-4" />
-              <span className="text-sm font-medium">Cheapest Disposal in Austin Area</span>
+              <span className="text-sm font-medium">Cheapest Disposal in the Austin, TX Area</span>
             </div>
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4" data-testid="text-hero-headline">
               Tired of the Clutter?
