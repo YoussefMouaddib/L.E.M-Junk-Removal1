@@ -44,8 +44,11 @@ export default function Contact() {
               <Clock className="w-8 h-8 text-green-600" />
             </div>
             <h2 className="text-2xl font-bold mb-2">Availability</h2>
-            <p className="text-muted-foreground mb-2 font-medium text-foreground italic">Open 7 Days a Week</p>
-            <p className="text-muted-foreground">7:00 AM — 8:00 PM</p>
+            <p className="text-muted-foreground mb-2 font-medium text-foreground italic">Flexible Hours</p>
+            <div className="text-muted-foreground space-y-1">
+              <p>Weekdays: 6:00 PM — 10:00 PM</p>
+              <p>Weekends: 7:00 AM — 8:00 PM</p>
+            </div>
             <div className="mt-6 flex items-center gap-2 text-green-600 font-semibold bg-green-50 px-4 py-2 rounded-full text-sm">
               <Zap className="w-4 h-4" />
               Same-Day Service Available

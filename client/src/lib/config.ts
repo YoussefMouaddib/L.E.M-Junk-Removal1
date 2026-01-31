@@ -13,6 +13,7 @@ export const BUSINESS_INFO = {
   phoneNumeric: "8329351405",
   slogan: "Real Jobs. Real Results.",
   location: "Serving Austin,TX & Surrounding Areas",
+  hours: "Weekdays: 6 PM - 10 PM | Weekends: 7 AM - 8 PM"
 };
 
 export const SLIDESHOW_IMAGES = [

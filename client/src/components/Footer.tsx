@@ -91,8 +91,9 @@ export function Footer() {
               <li className="flex items-start gap-3 text-sm text-muted-foreground">
                 <Clock className="w-4 h-4 mt-0.5 shrink-0 text-green-600" />
                 <div>
-                  <p>Open 7 Days a Week</p>
-                  <p>7am - 8pm</p>
+                  <p className="font-medium">Availability</p>
+                  <p>Weekdays: 6pm - 10pm</p>
+                  <p>Weekends: 7am - 8pm</p>
                 </div>
               </li>
             </ul>

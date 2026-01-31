@@ -22,10 +22,10 @@ const quickReplies = [
 
 const botResponses: Record<string, string> = {
   items: "We accept almost anything! Furniture, appliances, yard waste, construction debris, and more. We cannot accept hazardous materials like paint, chemicals, or tires in some cases. Call us to confirm specific items!",
-  availability: "We often have same-day or next-day availability! The best way to secure a slot is to Schedule Online or call us at " + BUSINESS_INFO.phone + ".",
-  scheduling: "It's easy! 1. Schedule a request online. 2. We'll call/text to confirm a time and give an estimate. 3. We show up and haul it away!",
+  availability: "Our service hours are Weekdays: 6 PM - 10 PM and Weekends: 7 AM - 8 PM. Call or text us at " + BUSINESS_INFO.phone + " to book!",
+  scheduling: "Reach out via call, text, or email! We're available Weekdays 6pm-10pm and Weekends 7am-8pm.",
   pricing: "Pricing is based on the volume of junk and the type of items. We provide a free estimate over the phone and confirm the final price on-site. No hidden fees!",
-  default: "Hi! I'm the L.E.M assistant. I can help with pricing, item questions, or scheduling. You can also call/text us at " + BUSINESS_INFO.phone + ".",
+  default: "Hi! I'm the L.E.M assistant. I can help with pricing, item questions, or scheduling. We're open Weekdays 6pm-10pm and Weekends 7am-8pm. You can also call/text us at " + BUSINESS_INFO.phone + ".",
 };
 
 function getBotResponse(message: string): string {
