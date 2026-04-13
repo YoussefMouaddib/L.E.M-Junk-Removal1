@@ -1,7 +1,7 @@
 # L.E.M Junk Removal Website
 
 ## Overview
-A clean, static-style marketing website for **L.E.M Junk Removal** (Austin, TX area). Built with React/TypeScript on the frontend and a minimal Express server that only serves the built files and a `/api/health` endpoint. No database, no forms, no backend integrations.
+A clean, static marketing website for **L.E.M Junk Removal** (Austin, TX area). Pure React frontend — no backend server, no database, no API calls. Deployable to Vercel or any static host.
 
 ## Business Info
 - **Name:** L.E.M Junk Removal
@@ -11,9 +11,9 @@ A clean, static-style marketing website for **L.E.M Junk Removal** (Austin, TX a
 - **Hours:** Weekdays 6PM–10PM | Weekends 7AM–8PM
 
 ## Architecture
-- **Frontend:** React + TypeScript + Vite + Tailwind CSS + shadcn/ui components
-- **Backend:** Express — serves static files in production; only exposes `/api/health`
-- **No database, no ORM, no authentication, no third-party webhooks**
+- **Frontend:** React + TypeScript + Vite + Tailwind CSS + shadcn/ui
+- **No backend, no database, no API calls**
+- Vite dev server runs on port 5000
 
 ## Key Files
 - `client/src/lib/config.ts` — Business info constants + image imports
@@ -23,17 +23,20 @@ A clean, static-style marketing website for **L.E.M Junk Removal** (Austin, TX a
 - `client/src/pages/Contact.tsx` — Static contact info cards (no form)
 - `client/src/components/Navigation.tsx` — Dark navbar with logo
 - `client/src/components/Footer.tsx` — Footer with logo, contact info, hours
-- `server/index.ts` — Express server entry point (reads PORT from env, fallback 5000)
-- `server/routes.ts` — Only `/api/health` endpoint
-- `railway.toml` — Railway deployment config (build + start commands)
-- `.env.example` — Only `NODE_ENV=production` required
+- `vite.config.ts` — Vite config (port 5000, path aliases)
+- `vercel.json` — Vercel deployment config (SPA rewrites)
 
 ## Color Scheme
 - Green accents: `green-600`
 - Dark navbar: `bg-[#121212]`
 
-## Deployment (Railway)
-- Build: `npm run build`
-- Start: `npm run start` (`node dist/index.cjs`)
-- Required env vars: `NODE_ENV=production` only
-- PORT is read from `process.env.PORT` with fallback to 5000
+## Scripts
+- `npm run dev` — Vite dev server on port 5000
+- `npm run build` — Production build to `dist/`
+- `npm run preview` — Preview the production build locally
+
+## Deployment (Vercel)
+- Build command: `npm run build`
+- Output directory: `dist`
+- Framework: Vite
+- SPA rewrites configured in `vercel.json`
