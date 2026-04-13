@@ -5,7 +5,6 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Navigation } from "@/components/Navigation";
 import { Footer } from "@/components/Footer";
-import { Chatbot } from "@/components/Chatbot";
 import Home from "@/pages/Home";
 import Services from "@/pages/Services";
 import About from "@/pages/About";
@@ -34,7 +33,6 @@ function App() {
             <Router />
           </main>
           <Footer />
-          <Chatbot />
         </div>
         <Toaster />
       </TooltipProvider>
